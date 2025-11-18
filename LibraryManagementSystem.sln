@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagementSystem", "LibraryManagementSystem\LibraryManagementSystem.csproj", "{FA014AB6-2402-4752-A1D8-0872D30A9819}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{91BE1C09-53E4-4CAA-B623-5688476A91CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{10860F50-7025-4E45-AC15-72EB55FDEBD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA014AB6-2402-4752-A1D8-0872D30A9819}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA014AB6-2402-4752-A1D8-0872D30A9819}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA014AB6-2402-4752-A1D8-0872D30A9819}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA014AB6-2402-4752-A1D8-0872D30A9819}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91BE1C09-53E4-4CAA-B623-5688476A91CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91BE1C09-53E4-4CAA-B623-5688476A91CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91BE1C09-53E4-4CAA-B623-5688476A91CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91BE1C09-53E4-4CAA-B623-5688476A91CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10860F50-7025-4E45-AC15-72EB55FDEBD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10860F50-7025-4E45-AC15-72EB55FDEBD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10860F50-7025-4E45-AC15-72EB55FDEBD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10860F50-7025-4E45-AC15-72EB55FDEBD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4AD583CE-2AC9-4D49-B38B-9C40443C61C2}
+	EndGlobalSection
+EndGlobal
